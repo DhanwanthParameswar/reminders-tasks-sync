@@ -1,0 +1,11 @@
+// Fill these in, then run `xcodegen generate`.
+
+// Your iOS OAuth client ID from Google Cloud Console (Credentials → OAuth client ID → iOS).
+// Looks like 1234567890-abcdefg.apps.googleusercontent.com
+GOOGLE_CLIENT_ID = 652105931704-mc0h5g2o06hafq929v5gat5ngoiv9hhu.apps.googleusercontent.com
+
+// Must match the bundle ID you entered when creating the iOS OAuth client.
+BUNDLE_ID = com.dhanwanth.tasksync
+
+// Your Apple developer team ID (Xcode → Settings → Accounts). Leave empty to pick it in Xcode.
+DEVELOPMENT_TEAM = Q6VZV3RC8P
