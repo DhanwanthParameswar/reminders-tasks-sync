@@ -6,7 +6,7 @@ Run: python3 scripts/make-icon.py
 import json, math, os
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "App", "AppIcon.icon")
-C, R, W = 512.0, 238.0, 82.0          # centre, ring radius, stroke width (1024-pt canvas)
+C, R, W = 512.0, 290.0, 96.0          # centre, ring radius, stroke width (1024-pt canvas)
 
 def pt(deg, r=R):
     a = math.radians(deg)
@@ -30,7 +30,7 @@ def arrow_arc(start, end):
 svg = lambda body: f'<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">{body}</svg>\n'
 
 ring = svg(arrow_arc(65, 210) + arrow_arc(245, 390))
-check = svg('<path d="M418,516 L486,584 L612,442" fill="none" stroke="#fff" stroke-width="80" '
+check = svg('<path d="M378,520 L470,612 L656,414" fill="none" stroke="#fff" stroke-width="104" '
             'stroke-linecap="round" stroke-linejoin="round"/>')
 
 os.makedirs(os.path.join(OUT, "Assets"), exist_ok=True)
